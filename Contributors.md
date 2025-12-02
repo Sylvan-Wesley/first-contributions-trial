@@ -2,8 +2,10 @@
 -[Shashank M N](https://github.com/Shashank07-debug)
 -[Mohd Aatif] (https://github.com/atifShaiKh0)
 -[Shubh Jain](https://github.com/shubhj8989)
+scandi
 -[Israel Chavez](https://github.com/SoyIsrael)
 -[Yash Lund](https://github.com/yashlund05)
+-[Chaitanya Medidar](https://github.com/chaitanyamedidar)
 -[Kaush Mendonca](https://github.com/slowanimals)
 -[Vukkem Bhuvaneshwar](https://github.com/bhuvanvjak)
 -[Jenil Macwan](https://github.com/JenilMacwan)
@@ -1734,3 +1736,6 @@ Maqsood Ansari
 - [Prince Singh] (https://github.com/Prince-Singh-Dev)
 - [PhishDestroy] (https://github.com/phishdestroy) 
 - [Cendemie Behagan](https://github.com/demiebehagan)
+- [XLASh] (https://github.com/XlaSh9914)
+- [Prem Jay](https://github.com/BruteForceRonin)
+- [Shabaz shaikh]
